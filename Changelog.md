@@ -29,6 +29,12 @@ Updated Rbac
 - Setup new ranks
 - Fixed missing commands
 
+Battlegrounds
+- Warsong Gulch min player count reduced to 3
+- Arathi Basin min player count reduced to 5
+- Eye of the Storm min player count reduced to 5
+
+
 
 
 
