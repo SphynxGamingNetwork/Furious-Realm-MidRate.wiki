@@ -20,10 +20,10 @@
 
 
 ###Database
-
-Daily Heroic reward changed to Emblem of Valor (x2)
-Random Heroic reward changed to Emblem of Heroism (x2)
-Daily Normal reward changed to Emblem of Heroism (x2) for level 80
+Looking for Group Finder
+- Daily Heroic reward changed to Emblem of Valor (x2)
+- Random Heroic reward changed to Emblem of Heroism (x2)
+- Daily Normal reward changed to Emblem of Heroism (x2) for level 80
 
 Updated Rbac
 - Setup new ranks
